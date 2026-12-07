@@ -1,10 +1,11 @@
 {
-  "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
   "name": "♾️ WeOwnNet 🌐 (docs)",
+  "description": "♾️ WeOwnNet 🌐 [DUNA][.OCA] Ecosystem ● 🏡 Real Estate and 🤝 cooperative ownership for everyone ● An 🤗 inclusive community, by 👥 invitation only.",
   "colors": {
     "primary": "#ff0000"
   },
+  "$schema": "https://mintlify.com/docs.json",
   "navigation": {
     "groups": [
       {
@@ -15,6 +16,5 @@
         ]
       }
     ]
-  },
-  "description": "♾️ WeOwnNet 🌐 [DUNA][.OCA] Ecosystem ● 🏡 Real Estate and 🤝 cooperative ownership for everyone ● An 🤗 inclusive community, by 👥 invitation only."
+  }
 }
