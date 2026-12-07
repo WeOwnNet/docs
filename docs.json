@@ -9,8 +9,12 @@
     "groups": [
       {
         "group": "Home",
-        "pages": ["index"]
+        "pages": [
+          "index",
+          "quickstart"
+        ]
       }
     ]
-  }
+  },
+  "description": "♾️ WeOwnNet 🌐 [DUNA][.OCA] Ecosystem ● 🏡 Real Estate and 🤝 cooperative ownership for everyone ● An 🤗 inclusive community, by 👥 invitation only."
 }
