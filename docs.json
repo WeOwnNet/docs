@@ -11,6 +11,7 @@
       {
         "group": "Home",
         "pages": [
+          "join",
           "quickstart"
         ]
       }
