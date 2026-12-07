@@ -11,7 +11,6 @@
       {
         "group": "Home",
         "pages": [
-          "index",
           "quickstart"
         ]
       }
